@@ -229,9 +229,13 @@ a{color:inherit}img{max-width:100%;display:block}
         <ul class="pts">
           <li>Full-stack document indexing and semantic retrieval with chunking, embeddings and vector similarity search to ground LLM answers in source records.</li>
           <li>Structured logging of latency, token cost and failure modes, plus input validation, parameterised queries and environment-based secrets.</li>
+          <li>Every answer cites its sources, citations are checked against the retrieved passages, and a live dashboard tracks p50/p95 latency, cost and failure modes.</li>
         </ul>
-        <ul class="chips" aria-label="Tech stack"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Python</li><li>Django REST</li><li>PostgreSQL</li><li>OpenAI / Claude APIs</li></ul>
-        <div class="links"><span class="pill soon">Live demo coming soon</span><a class="btn" data-gh="rag-knowledge-assistant" href="#" target="_blank" rel="noopener">Source code</a></div>
+        <ul class="chips" aria-label="Tech stack"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Python</li><li>Django REST</li><li>PostgreSQL + pgvector</li><li>Gemini / OpenAI / Claude APIs</li></ul>
+        <div class="links">
+          <a class="btn primary" href="https://rag-knowledge-assistant.vercel.app" target="_blank" rel="noopener" title="Free hosting: the first load can take up to a minute">Live demo</a>
+          <a class="btn" data-gh="rag-knowledge-assistant" href="#" target="_blank" rel="noopener">Source code</a>
+        </div>
       </article>
     </div>
     <p class="note">The two illustrations above use sample data.</p>
